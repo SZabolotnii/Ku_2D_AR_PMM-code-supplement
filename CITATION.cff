@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code supplement, please cite the accompanying paper."
+title: "Ku-2D AR PMM code supplement"
+authors:
+  - family-names: "Zabolotnii"
+    given-names: "Serhii"
+    orcid: "https://orcid.org/0000-0003-0242-2234"
+date-released: "2026-07-02"
+repository-code: "https://github.com/SZabolotnii/Ku_2D_AR_PMM-code-supplement"
+keywords:
+  - "spatial autoregression"
+  - "polynomial maximization method"
+  - "robust estimation"
+  - "Monte Carlo"
+  - "characteristic functions"
+license: "NOASSERTION"

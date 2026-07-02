@@ -1,0 +1,25 @@
+\begin{table}[t]\centering\small
+\caption{Closed-form variance-reduction coefficient vs.\ empirical variance ratio (clean, $n=64$). $g_2^{\mathrm{pred}}=1-c_3^2/(2+c_4)$. Entries are marked `--' where the population moments do not exist: $\alpha$-stable (no finite variance) and Student-$t_3$ (no finite third or fourth moment); for these, $g_2$ is undefined and the empirical variance ratios are reported descriptively only.}\label{tab:gvalid}
+\begin{tabular}{lrrrrr}
+\toprule
+family & $c_3$ & $c_4$ & $g_2^{\mathrm{pred}}$ & PMM$_2$ var-ratio & PMM$_3$ var-ratio \\
+\midrule
+gaussian & -0.00 & -0.01 & 1.000 & 0.999 & 1.004 \\
+laplace & -0.00 & 3.03 & 1.000 & 1.000 & 0.876 \\
+skewnormal\_a4 & 0.78 & 0.61 & 0.768 & 0.787 & 0.704 \\
+skewnormal\_a8 & 0.94 & 0.82 & 0.684 & 0.691 & 0.519 \\
+gamma\_k2 & 1.41 & 2.95 & 0.598 & 0.641 & 0.518 \\
+gamma\_k4 & 0.99 & 1.47 & 0.715 & 0.684 & 0.612 \\
+twopiece\_g2 & 0.49 & 0.16 & 0.888 & 0.909 & 0.887 \\
+student\_df3 & -- & -- & -- & 0.968 & 0.819 \\
+student\_df5 & -0.04 & 8.18 & 1.000 & 1.000 & 0.847 \\
+student\_df8 & 0.02 & 1.40 & 1.000 & 0.997 & 0.951 \\
+contam\_10pct\_3x & 0.03 & 5.42 & 1.000 & 1.002 & 0.805 \\
+gengauss\_b1.2 & -0.01 & 1.77 & 1.000 & 1.000 & 0.908 \\
+gengauss\_b1.5 & -0.02 & 0.75 & 1.000 & 0.998 & 0.943 \\
+stable\_a1.8 & -- & -- & -- & 0.892 & 0.762 \\
+stable\_a1.5 & -- & -- & -- & 0.021 & 0.017 \\
+stable\_a1.2 & -- & -- & -- & 0.680 & 0.523 \\
+\bottomrule
+\end{tabular}
+\end{table}

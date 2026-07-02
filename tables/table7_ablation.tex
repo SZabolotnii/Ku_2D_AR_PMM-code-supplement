@@ -1,0 +1,28 @@
+\begin{table}[t]\centering\small
+\caption{Component ablation at $n=64$, $R=200$. Each ladder adds one mechanism of the apparatus at a
+time; \emph{rel.\ OLS} is the mean total MSE relative to OLS over the family group, and \emph{marg.}
+is the factor versus the row above (a value $<1$ means the added component helped). \emph{Top:} on the
+five clean asymmetric families, the degree-2 skewness channel delivers essentially all of the gain,
+the degree-3 kurtosis channel adds a little, and leverage bounding is neutral on clean data.
+\emph{Bottom:} under $10\%$ additive outliers (mean over all $16$ families), bounded-innovation
+cleaning (BIP) is the decisive step, and the moment-free CF-PMM refit adds a further reduction.}
+\label{tab:ablation}
+\begin{tabular}{lrrr}
+\toprule
+component (cumulative) & mean MSE & rel.\ OLS & marg. \\
+\midrule
+\multicolumn{4}{l}{\emph{(A) Clean asymmetric innovations --- the polynomial-maximization side}}\\
+OLS (baseline) & 0.0006 & 1.00 &  \\
+$+$ degree-2 skewness channel ($\mathrm{PMM}_2$) & 0.0005 & 0.75 & 0.75 \\
+$+$ degree-3 kurtosis channel ($\mathrm{PMM}_3$) & 0.0004 & 0.65 & 0.88 \\
+$+$ leverage bounding ($\mathrm{PMM}_3\subset$GM) & 0.0004 & 0.66 & 1.01 \\
+\addlinespace
+\multicolumn{4}{l}{\emph{(B) $10\%$ additive outliers --- the robust-cleaning side}}\\
+OLS (baseline) & 0.3598 & 1.00 &  \\
+$+$ residual bounding (Huber) & 0.3692 & 1.03 & 1.03 \\
+$+$ leverage bounding (GM) & 0.2928 & 0.81 & 0.79 \\
+$+$ bounded-innovation cleaning (BIP) & 0.1019 & 0.28 & 0.35 \\
+$+$ moment-free refit (BIP$+$CF-PMM) & 0.0934 & 0.26 & 0.92 \\
+\bottomrule
+\end{tabular}
+\end{table}

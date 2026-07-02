@@ -1,0 +1,21 @@
+\begin{table}[t]\centering\small
+\caption{Broader simulation: the headline verdicts outside the separable additive-outlier setting
+($n=64$, $R=120$, compact estimator set). \emph{Non-separable} uses a genuine three-parameter NSHP
+field $\varphi=(0.4,0.3,0.10)$ with $\varphi_{11}{=}{+}0.10\neq-\varphi_{10}\varphi_{01}{=}{-}0.12$;
+\emph{replacement} (a fraction of pixels replaced, not added) and \emph{clustered} ($4\times4$ outlier
+blocks) are alternative $10\%$ gross-error models on the separable field. The clean-asymmetric PMM win
+(MSE ratio best-PMM/best-robust $<1$) and the scattered-outlier BIP win both persist (including under
+replacement contamination); the one new boundary is \emph{clustered} contamination, where
+leverage-bounding GM overtakes BIP---the separable bounded-innovation cleaning is tuned for scattered,
+not block, outliers.}
+\label{tab:broader}
+\begin{tabular}{lll}
+\toprule
+regime & clean asymmetric (PMM/robust ratio) & $10\%$ outliers (winner) \\
+\midrule
+non-separable $\varphi_{11}{=}{+}0.10$ & PMM wins all 5 (ratio 0.55--0.89) & BIP (all) \\
+replacement (sep.\ field) & --- (additive-free model) & BIP (all) \\
+clustered $4{\times}4$ blocks (sep.) & --- & GM \\
+\bottomrule
+\end{tabular}
+\end{table}

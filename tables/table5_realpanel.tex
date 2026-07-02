@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\small
+\caption{NSHP AR-2D residual diagnostics on eight standard \texttt{scikit-image} test images (OLS fit, central $256\times256$ crop, standardized). Residuals are heavy-tailed for every image (excess kurtosis $>0$ throughout) while skewness is mild and of either sign. This locates natural-image residuals predominantly in the heavy-tailed, mildly-asymmetric zone of the regime map.}\label{tab:realpanel}
+\begin{tabular}{lrrr}
+\toprule
+image & residual skewness & residual excess kurtosis & $n_{\mathrm{px}}$ \\
+\midrule
+\texttt{camera} & +0.354 & +13.12 & 65025 \\
+\texttt{brick} & -0.043 & +12.54 & 65025 \\
+\texttt{page} & -0.218 & +7.57 & 36100 \\
+\texttt{gravel} & -0.177 & +2.65 & 65025 \\
+\texttt{grass} & -0.025 & +3.22 & 65025 \\
+\texttt{coins} & -0.007 & +9.81 & 65025 \\
+\texttt{moon} & -0.460 & +48.76 & 65025 \\
+\texttt{text} & -0.317 & +9.58 & 29241 \\
+\midrule
+range & [-0.460,\,+0.354] & [+2.65,\,+48.76] & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

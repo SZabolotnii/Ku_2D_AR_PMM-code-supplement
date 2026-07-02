@@ -1,0 +1,58 @@
+{
+  "R": 120,
+  "n": 64,
+  "phi_ns": [
+    0.4,
+    0.3,
+    0.1
+  ],
+  "regimes": {
+    "nonseparable": {
+      "clean": {
+        "skewnormal_a4": {
+          "clean_pmm": "PMM3",
+          "clean_sym": "Huber",
+          "ratio": 0.6926511230152554
+        },
+        "skewnormal_a8": {
+          "clean_pmm": "PMM3_GM",
+          "clean_sym": "Huber",
+          "ratio": 0.5501206491966235
+        },
+        "gamma_k2": {
+          "clean_pmm": "PMM3",
+          "clean_sym": "Huber",
+          "ratio": 0.5504212343036595
+        },
+        "gamma_k4": {
+          "clean_pmm": "PMM3",
+          "clean_sym": "Huber",
+          "ratio": 0.6802495448585824
+        },
+        "twopiece_g2": {
+          "clean_pmm": "PMM3",
+          "clean_sym": "Huber",
+          "ratio": 0.8851923330626137
+        }
+      },
+      "ao10": {
+        "skewnormal_a4": "BIP",
+        "skewnormal_a8": "BIP",
+        "student_df3": "BIP",
+        "stable_a1.5": "BIP"
+      }
+    },
+    "replacement": {
+      "skewnormal_a4": "BIP",
+      "skewnormal_a8": "BIP",
+      "student_df3": "BIP",
+      "stable_a1.5": "BIP"
+    },
+    "clustered": {
+      "skewnormal_a4": "GM",
+      "skewnormal_a8": "GM",
+      "student_df3": "GM",
+      "stable_a1.5": "GM"
+    }
+  }
+}

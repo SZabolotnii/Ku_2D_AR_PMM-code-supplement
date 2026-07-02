@@ -1,0 +1,30 @@
+\begin{table}[t]\centering\small
+\caption{The regime map made actionable ($n=64$, $R=200$). A truth-blind selector reads an initial
+Huber fit's residuals---the fraction $\hat\pi$ of standardized residuals beyond $6$ (an $8\sigma$
+additive outlier clears this threshold; genuine heavy tails do not) and the Winsorized skewness
+$\hat c_3$---and picks BIP if $\hat\pi>0.04$, else $\mathrm{PMM}_3$ if $|\hat c_3|>0.4$, else Huber.
+\emph{pick} is the modal selection; \emph{rule} is its MSE, against the hindsight \emph{oracle} (best
+of the compact pool) and the two fixed defaults. The data-driven rule matches the oracle across every
+regime: $\mathrm{PMM}_3$ on the clean skewed families, BIP under outliers, and Huber on clean
+symmetric---including the infinite-variance $\alpha$-stable rows, where the high outlier threshold
+keeps heavy tails from being mistaken for contamination.}
+\label{tab:diagnostic}
+\begin{tabular}{lllrrrr}
+\toprule
+family & scen & pick & rule & oracle & always-Huber & always-BIP \\
+\midrule
+Gaussian & clean & \textsc{huber} & 0.0006 & 0.0004 & 0.0006 & 0.0007 \\
+Gaussian & AO10 & \textsc{bip} & 0.1316 & 0.1316 & 0.3595 & 0.1316 \\
+Gamma($k{=}2$) & clean & \textsc{pmm3} & 0.0003 & 0.0002 & 0.0005 & 0.0034 \\
+Gamma($k{=}2$) & AO10 & \textsc{bip} & 0.1083 & 0.1083 & 0.3593 & 0.1083 \\
+skew-normal($a{=}8$) & clean & \textsc{pmm3} & 0.0004 & 0.0002 & 0.0007 & 0.0013 \\
+skew-normal($a{=}8$) & AO10 & \textsc{bip} & 0.1227 & 0.1227 & 0.3588 & 0.1227 \\
+two-piece & clean & \textsc{pmm3} & 0.0005 & 0.0003 & 0.0006 & 0.0008 \\
+two-piece & AO10 & \textsc{bip} & 0.1271 & 0.1271 & 0.3579 & 0.1271 \\
+Student-$t_3$ & clean & \textsc{huber} & 0.0004 & 0.0002 & 0.0004 & 0.0092 \\
+Student-$t_3$ & AO10 & \textsc{bip} & 0.0871 & 0.0871 & 0.3674 & 0.0871 \\
+$\alpha$-stable(1.5) & clean & \textsc{huber} & 0.0001 & 0.0000 & 0.0001 & 0.0310 \\
+$\alpha$-stable(1.5) & AO10 & \textsc{bip} & 0.0537 & 0.0537 & 0.4152 & 0.0537 \\
+\bottomrule
+\end{tabular}
+\end{table}

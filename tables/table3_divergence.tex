@@ -1,0 +1,21 @@
+\begin{table}[t]\centering\small
+\caption{Divergence audit under $\alpha$-stable innovations ($n=64$, out of $R=200$): sane replications for the moment-based PATP and PMM$_3$, with median $\mathrm{cond}(F_3)$. The fractional PATP basis breaks at small $\alpha$.}\label{tab:diverge}
+\begin{tabular}{llrrr}
+\toprule
+family & scen & PATP $n_{\mathrm{ok}}$ & PMM$_3$ $n_{\mathrm{ok}}$ & median cond$(F_3)$ \\
+\midrule
+stable\_a1.8 & clean & 200 & 200 & 1.3e+06 \\
+stable\_a1.8 & AO5 & 195 & 199 & 7.7e+05 \\
+stable\_a1.8 & AO10 & 198 & 200 & 1.2e+06 \\
+\addlinespace
+stable\_a1.5 & clean & 194 & 200 & 5.9e+08 \\
+stable\_a1.5 & AO5 & 145 & 199 & 1.1e+08 \\
+stable\_a1.5 & AO10 & 165 & 200 & 5.5e+07 \\
+\addlinespace
+stable\_a1.2 & clean & 91 & 200 & 8.2e+11 \\
+stable\_a1.2 & AO5 & 41 & 199 & 1.1e+11 \\
+stable\_a1.2 & AO10 & 74 & 200 & 2.4e+10 \\
+\addlinespace
+\bottomrule
+\end{tabular}
+\end{table}

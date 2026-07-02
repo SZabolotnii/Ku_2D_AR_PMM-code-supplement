@@ -1,0 +1,143 @@
+{
+  "R": 200,
+  "n": 64,
+  "thresholds": {
+    "pi0": 0.04,
+    "c30": 0.4
+  },
+  "cells": {
+    "gaussian|clean": {
+      "rule_mse": 0.0006387103484363735,
+      "oracle_mse": 0.0004490879997313296,
+      "huber_mse": 0.0006387103484363735,
+      "bip_mse": 0.0006937979967241883,
+      "modal_pick": "Huber",
+      "pick_counts": {
+        "Huber": 200
+      },
+      "regret_rule_over_oracle": 1.4222387345430896
+    },
+    "gaussian|AO10": {
+      "rule_mse": 0.1315816711191843,
+      "oracle_mse": 0.1315816711191843,
+      "huber_mse": 0.35950761716374996,
+      "bip_mse": 0.1315816711191843,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    },
+    "gamma_k2|clean": {
+      "rule_mse": 0.0002943573355477715,
+      "oracle_mse": 0.0001895891579152558,
+      "huber_mse": 0.0005491565351573842,
+      "bip_mse": 0.0033657486795952594,
+      "modal_pick": "PMM3",
+      "pick_counts": {
+        "PMM3": 200
+      },
+      "regret_rule_over_oracle": 1.552606376781028
+    },
+    "gamma_k2|AO10": {
+      "rule_mse": 0.10826972495615303,
+      "oracle_mse": 0.10826972495615303,
+      "huber_mse": 0.3592815764471716,
+      "bip_mse": 0.10826972495615303,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    },
+    "skewnormal_a8|clean": {
+      "rule_mse": 0.0003579814071864614,
+      "oracle_mse": 0.0002404168283091976,
+      "huber_mse": 0.0006541977579425956,
+      "bip_mse": 0.0012554626221424792,
+      "modal_pick": "PMM3",
+      "pick_counts": {
+        "PMM3": 200
+      },
+      "regret_rule_over_oracle": 1.4890031188917658
+    },
+    "skewnormal_a8|AO10": {
+      "rule_mse": 0.12272461426472939,
+      "oracle_mse": 0.12272461426472939,
+      "huber_mse": 0.3587578976323059,
+      "bip_mse": 0.12272461426472939,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    },
+    "twopiece_g2|clean": {
+      "rule_mse": 0.0005016321704441388,
+      "oracle_mse": 0.00034501573560420147,
+      "huber_mse": 0.0006391707918995557,
+      "bip_mse": 0.0008225120182476736,
+      "modal_pick": "PMM3",
+      "pick_counts": {
+        "PMM3": 199,
+        "Huber": 1
+      },
+      "regret_rule_over_oracle": 1.4539399762902587
+    },
+    "twopiece_g2|AO10": {
+      "rule_mse": 0.12714503789990375,
+      "oracle_mse": 0.12714503789990375,
+      "huber_mse": 0.3578805353916735,
+      "bip_mse": 0.12714503789990375,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    },
+    "student_df3|clean": {
+      "rule_mse": 0.00035250961397344113,
+      "oracle_mse": 0.0002198275888956918,
+      "huber_mse": 0.00035250961397344113,
+      "bip_mse": 0.009163752154942272,
+      "modal_pick": "Huber",
+      "pick_counts": {
+        "Huber": 200
+      },
+      "regret_rule_over_oracle": 1.6035731263044828
+    },
+    "student_df3|AO10": {
+      "rule_mse": 0.08708412662007486,
+      "oracle_mse": 0.08708412662007486,
+      "huber_mse": 0.36743804244943795,
+      "bip_mse": 0.08708412662007486,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    },
+    "stable_a1.5|clean": {
+      "rule_mse": 7.424723011926004e-05,
+      "oracle_mse": 4.666087957456715e-05,
+      "huber_mse": 7.424723011926004e-05,
+      "bip_mse": 0.03097596382969401,
+      "modal_pick": "Huber",
+      "pick_counts": {
+        "Huber": 200
+      },
+      "regret_rule_over_oracle": 1.5912093984556825
+    },
+    "stable_a1.5|AO10": {
+      "rule_mse": 0.05368648393917191,
+      "oracle_mse": 0.05368648393917191,
+      "huber_mse": 0.41521698330153567,
+      "bip_mse": 0.05368648393917191,
+      "modal_pick": "BIP",
+      "pick_counts": {
+        "BIP": 200
+      },
+      "regret_rule_over_oracle": 1.0
+    }
+  }
+}

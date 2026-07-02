@@ -1,0 +1,33 @@
+\begin{table}[t]\centering\small
+\caption{Refining BIP under additive outliers: replacing BIP's Huber refit with a CF-PMM (moment-free, redescending-objective) refit on the BIP-cleaned field. Total MSE at $n=64$, $R=200$; both estimators evaluated on the same simulated fields. \emph{ratio}~$=$~MSE(BIP$+$CF-PMM)$/$MSE(BIP); $\checkmark$ marks a strict win for the combination (paired bootstrap, $2.5\%$ lower bound of the per-replication MSE difference $>0$). The combination wins under outliers across every family and loses on clean data.}\label{tab:combo}
+\begin{tabular}{llrrrl}
+\toprule
+family & scen & BIP($+$Huber) & BIP$+$CF-PMM & ratio & strict win \\
+\midrule
+gaussian & clean & \textbf{0.0008} & 0.0022 & 2.840 & (BIP) \\
+ & AO5 & 0.0429 & \textbf{0.0320} & 0.745 & $\checkmark$ \\
+ & AO10 & 0.1282 & \textbf{0.1053} & 0.821 & $\checkmark$ \\
+\addlinespace
+skewnormal\_a4 & clean & \textbf{0.0011} & 0.0045 & 4.076 & (BIP) \\
+ & AO5 & 0.0390 & \textbf{0.0308} & 0.790 & $\checkmark$ \\
+ & AO10 & 0.1264 & \textbf{0.0977} & 0.772 & $\checkmark$ \\
+\addlinespace
+skewnormal\_a8 & clean & \textbf{0.0014} & 0.0080 & 5.897 & (BIP) \\
+ & AO5 & 0.0374 & \textbf{0.0326} & 0.873 & $\checkmark$ \\
+ & AO10 & 0.1222 & \textbf{0.0940} & 0.770 & $\checkmark$ \\
+\addlinespace
+gamma\_k2 & clean & \textbf{0.0032} & 0.0181 & 5.584 & (BIP) \\
+ & AO5 & 0.0271 & \textbf{0.0215} & 0.793 & $\checkmark$ \\
+ & AO10 & 0.1068 & \textbf{0.0715} & 0.670 & $\checkmark$ \\
+\addlinespace
+gamma\_k4 & clean & \textbf{0.0018} & 0.0054 & 2.974 & (BIP) \\
+ & AO5 & 0.0348 & \textbf{0.0269} & 0.774 & $\checkmark$ \\
+ & AO10 & 0.1191 & \textbf{0.0895} & 0.752 & $\checkmark$ \\
+\addlinespace
+twopiece\_g2 & clean & \textbf{0.0008} & 0.0028 & 3.352 & (BIP) \\
+ & AO5 & 0.0416 & \textbf{0.0336} & 0.808 & $\checkmark$ \\
+ & AO10 & 0.1283 & \textbf{0.1022} & 0.796 & $\checkmark$ \\
+\addlinespace
+\bottomrule
+\end{tabular}
+\end{table}
